@@ -60,3 +60,10 @@ The best thing about volumes are that multiple containers can use it. Heres an e
 `docker volume create psqldata`
 
 `docker container run -d --name psql -v psqldata:/var/lib/postgresql/data postgres:9.6.1`
+
+## Updating a database and still using the previous versions data
+
+`docker container run -d --name psql -v psqldata:/var/lib/postgresql/data postgres:9.6.2`
+
+And thats it the only thing is that only 1 database can be running because only 1 can access it at a time.
+
