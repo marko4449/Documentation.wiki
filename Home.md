@@ -48,4 +48,4 @@ Since the newer nginx didnt have a ping command for me to test with the course i
 
 Since mynqinx isnt in the same network the ping command will say that it is a bad address. Then again database is located in the web network just like nalpine that means it will ping the container.
 
-By testing around a bit i saw that you can add containers to multiple networks and now i can also ping mynqinx which i couldnt before. But further information is needed in case its bad practice having containers in multiple networks.
+> By testing around a bit i saw that you can add containers to multiple networks and now i can also ping mynqinx which i couldnt before. But further information is needed in case its bad practice having containers in multiple networks.
