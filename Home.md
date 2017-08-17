@@ -1,4 +1,4 @@
-# # # # # # # # Running a container
+# Running a container
 
 ```````````docker container run -d -p 3306:3306 --name database -e MYSQL_RANDOM_ROOT_PASSWORD=yes mysql```````````
 
@@ -14,7 +14,7 @@ Also images have different kinds of versions you can choose for example instead 
 
 ```````````docker container logs database```````````
 
-## ## ## ## ## ## ## ## Accessing a running container
+## Accessing a running container
 
 Since i have an active SQL container(named database) some time in the future i want to access its bash for whatever reason with the following command.
 
@@ -28,9 +28,9 @@ exec is to run a command in a running container
 
 -i = interactive t = tty
 
-# # # # # # # # Docker network basic commands
+# Docker network basic commands
 
-## ## ## ## ## ## ## ## # # # # # # # # Creating a docker network
+## Creating a docker network
 
 ```````````docker network create web```````````
 
@@ -39,7 +39,7 @@ Now lets add two existing containers to the newly created network
 ```````````docker network connect web database```````````
 ```````````docker network connect web nalpine```````````
 
-## ## ## ## ## ## ## ## Pinging other containers that are in the same network
+# Pinging other containers that are in the same network
 
 Since the newer nginx didnt have a ping command for me to test with the course im learning i was advised to use nginx:alpine image.
 
@@ -49,3 +49,5 @@ Since the newer nginx didnt have a ping command for me to test with the course i
 Since mynqinx isnt in the same network the ping command will say that it is a bad address. Then again database is located in the web network just like nalpine that means it will ping the container.
 
 > By testing around a bit i saw that you can add containers to multiple networks and now i can also ping mynqinx which i couldnt before. But further information is needed in case its bad practice having containers in multiple networks.
+
+# Docker Volumes
