@@ -1,0 +1,51 @@
+# # # # # # # # Running a container
+
+```````````docker container run -d -p 3306:3306 --name database -e MYSQL_RANDOM_ROOT_PASSWORD=yes mysql```````````
+
+--p publishes a containers ports that the user assigned
+
+-d lets the container run in the background
+
+Random root password is self explanatory. To see the info that was being processed you have to use the logs command.
+
+If the container is only used for testing and the user wants to automatically remove it after exiting use the --rm option.
+
+Also images have different kinds of versions you can choose for example instead of getting the default ubuntu we add it a colon and the version we need ubuntu:14.04 or centos:7.
+
+```````````docker container logs database```````````
+
+## ## ## ## ## ## ## ## Accessing a running container
+
+Since i have an active SQL container(named database) some time in the future i want to access its bash for whatever reason with the following command.
+
+```````````docker container exec -it database bash```````````
+
+Of course you can create a container and at the same time access it by using this command
+
+```````````docker container run -it --name cent centos:7 bash```````````
+
+exec is to run a command in a running container
+
+-i = interactive t = tty
+
+# # # # # # # # Docker network basic commands
+
+## ## ## ## ## ## ## ## # # # # # # # # Creating a docker network
+
+```````````docker network create web```````````
+
+Now lets add two existing containers to the newly created network
+
+```````````docker network connect web database```````````
+```````````docker network connect web nalpine```````````
+
+## ## ## ## ## ## ## ## Pinging other containers that are in the same network
+
+Since the newer nginx didnt have a ping command for me to test with the course im learning i was advised to use nginx:alpine image.
+
+```````````docker container exec nalpine ping database```````````
+```````````docker container exec nalpine ping mynqinx```````````
+
+Since mynqinx isnt in the same network the ping command will say that it is a bad address. Then again database is located in the web network just like nalpine that means it will ping the container.
+
+By testing around a bit i saw that you can add containers to multiple networks and now i can also ping mynqinx which i couldnt before. But further information is needed in case its bad practice having containers in multiple networks.
