@@ -43,8 +43,8 @@ Now lets add two existing containers to the newly created network
 
 Since the newer nginx didnt have a ping command for me to test with the course im learning i was advised to use nginx:alpine image.
 
-```````````docker container exec nalpine ping database```````````
-```````````docker container exec nalpine ping mynqinx```````````
+```````````docker container exec nalpine ping database
+docker container exec nalpine ping mynqinx```````````
 
 Since mynqinx isnt in the same network the ping command will say that it is a bad address. Then again database is located in the web network just like nalpine that means it will ping the container.
 
