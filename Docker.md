@@ -67,3 +67,15 @@ Previously we ran a container Postgres 9.6.1 with volume psqldata:/var/lib/postg
 
 And thats it the only thing is that only 1 database can be running because only 1 can access it at a time.
 
+# Docker-compose CLI tool installation for linux
+
+First we download it
+
+`sudo curl -o /usr/local/bin/docker-compose -L "https://github.com/docker/compose/releases/download/1.15.0/docker-compose-$(uname -s)-$(uname -m)"`
+
+Secondly we give the executable rights 
+
+`sudo chmod +x /usr/local/bin/docker-compose`
+
+And then we check if it has been correctly installed
+`docker-compose -v`
