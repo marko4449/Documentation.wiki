@@ -78,4 +78,5 @@ Secondly we give the executable rights
 `sudo chmod +x /usr/local/bin/docker-compose`
 
 And then we check if it has been correctly installed
+
 `docker-compose -v`
