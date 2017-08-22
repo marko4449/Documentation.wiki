@@ -84,3 +84,5 @@ And then we check if it has been correctly installed
 `docker-compose up` same principle as docker container run etc, wont run in background
 
 `docker-compose -d` will run in background
+
+> While fiddling with the docker compose assignment i tried adding phpmyadmin to mysql. To do that just simply add another services with the phpmyadmin image and most importantly add a PMA_ARBITRARY=1 so it can connect to mysql.
