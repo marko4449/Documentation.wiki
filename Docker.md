@@ -80,3 +80,7 @@ Secondly we give the executable rights
 And then we check if it has been correctly installed
 
 `docker-compose -v`
+## Docker-compose commands
+`docker-compose up` same principle as docker container run etc, wont run in background
+
+`docker-compose -d` will run in background
