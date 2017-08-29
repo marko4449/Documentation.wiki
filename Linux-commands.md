@@ -10,8 +10,8 @@
 
 `grep word filename.txt`
 
-search for files containing string 
+### search for files containing string 
 
-egrep -l 500 *
+`egrep -l 500 *`
 
 search files by extension
