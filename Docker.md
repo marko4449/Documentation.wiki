@@ -29,6 +29,12 @@ exec is to run a command in a running container
 
 -i = interactive t = tty
 
+## Stopping or removing all containers
+
+`docker stop $(docker ps -a -q)`
+
+`docker rm $(docker ps -a -q)`
+
 # Docker network basic commands
 
 ## Creating a docker network
