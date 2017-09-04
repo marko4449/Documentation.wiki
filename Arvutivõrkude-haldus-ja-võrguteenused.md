@@ -25,10 +25,44 @@ The ability to get a computers SID without searching the registry. Also works fo
 
 ## PSinfo
 
-Gives you the machines information from uptime to the type of video driver it uses. (fucker didnt work.. only locally)
+Gives you the machines information from uptime to the type of video driver it uses. (fucker didnt work.. only locally Remote Registry service isnt enabled run -> services.msc)
+$d disk information
+$h hotfixes
+$s installed applications and their versions
 
 ## PSKill
 PSKill allows us to kill processess either locally or on remote targets. An example is if i screw up with PSexec i can use PSKill to kill the process.
 
 `PsKill \\test u $username -p $password notepad`
+
+
+##PSloggedon
+Shows all users logged on the target locally and remotely.
+
+##PSLoglist
+Shows the event log
+Theres a shit ton of options here...
+
+`psloglist \\test -u $username -p $password System`
+
+##PsPasswd
+Changes password
+`pspasswd \\test -u $username -p $password $targetuser $newpassword`
+
+Benefit: you can change passwords for multiple computers at once.
+
+##PsPing
+Really dude you need info for this?
+
+`psping test`
+
+also
+
+`psping test:80`
+
+##PsService
+
+`psservice \\test -u $username -p $password $cmd $options`
+
+$cmd-> start, stop, restart, pause, find, config and more
 
