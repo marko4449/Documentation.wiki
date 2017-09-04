@@ -1,4 +1,4 @@
-#PS TOOLS setup
+# PS TOOLS setup
 
 Firstly make the target computer discoverable through advanced sharing settings and turn on network discovery.
 Secondly if the psexec doesnt connect and gives the error ACCESS DENIED then follow the next steps. 
@@ -9,4 +9,4 @@ Secondly if the psexec doesnt connect and gives the error ACCESS DENIED then fol
 * Set its value to 1
 * Reboot your remove server
 
-##PS Exec
+## PS Exec
