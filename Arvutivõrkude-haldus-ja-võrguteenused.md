@@ -9,7 +9,7 @@ Secondly if the psexec doesnt connect and gives the error ACCESS DENIED then fol
 * Set its value to 1
 * Reboot your remove server
 
-## PS Exec
+## PSExec
 
 Lets us access the target computer remotely.
 
@@ -24,11 +24,11 @@ The ability to get a computers SID without searching the registry. Also works fo
 `psgetsid \\test -u $username -p $password`
 
 ## PSinfo
-
+PSinfo \\test
 Gives you the machines information from uptime to the type of video driver it uses. (fucker didnt work.. only locally Remote Registry service isnt enabled run -> services.msc)
-$d disk information
-$h hotfixes
-$s installed applications and their versions
+-d disk information
+-h hotfixes
+-s installed applications and their versions
 
 ## PSKill
 PSKill allows us to kill processess either locally or on remote targets. An example is if i screw up with PSexec i can use PSKill to kill the process.
@@ -36,22 +36,22 @@ PSKill allows us to kill processess either locally or on remote targets. An exam
 `PsKill \\test u $username -p $password notepad`
 
 
-##PSloggedon
+## PSloggedon
 Shows all users logged on the target locally and remotely.
 
-##PSLoglist
+## PSLoglist
 Shows the event log
 Theres a shit ton of options here...
 
 `psloglist \\test -u $username -p $password System`
 
-##PsPasswd
+## PsPasswd
 Changes password
 `pspasswd \\test -u $username -p $password $targetuser $newpassword`
 
 Benefit: you can change passwords for multiple computers at once.
 
-##PsPing
+## PsPing
 Really dude you need info for this?
 
 `psping test`
@@ -60,9 +60,16 @@ also
 
 `psping test:80`
 
-##PsService
+## PsService
 
 `psservice \\test -u $username -p $password $cmd $options`
 
 $cmd-> start, stop, restart, pause, find, config and more
+
+## PsShutdown
+
+psshutdown \\test
+
+-d instead hibernate
+
 
