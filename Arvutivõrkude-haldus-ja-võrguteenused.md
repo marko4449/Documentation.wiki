@@ -10,3 +10,9 @@ Secondly if the psexec doesnt connect and gives the error ACCESS DENIED then fol
 * Reboot your remove server
 
 ## PS Exec
+
+Lets us access the target computer remotely.
+
+psexec \\$ip -u username -p password $cmd
+
+$cmd - command prompt, notepad anything you want to execute. Also by adding -i you can display the executable on the targets screen.
