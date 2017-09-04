@@ -9,7 +9,7 @@ Secondly if the psexec doesnt connect and gives the error ACCESS DENIED then fol
 * Set its value to 1
 * Reboot your remove server
 
-## PSExec
+## PsExec
 
 Lets us access the target computer remotely.
 
@@ -17,29 +17,29 @@ Lets us access the target computer remotely.
 
 $cmd - command prompt, notepad anything you want to execute. Also by adding -i you can display the executable on the targets screen.
 
-## PSGetSid
+## PsGetSid
 
 The ability to get a computers SID without searching the registry. Also works for local users.
 
 `psgetsid \\test -u $username -p $password`
 
-## PSinfo
+## PsInfo
 PSinfo \\test
 Gives you the machines information from uptime to the type of video driver it uses. (fucker didnt work.. only locally Remote Registry service isnt enabled run -> services.msc)
 -d disk information
 -h hotfixes
 -s installed applications and their versions
 
-## PSKill
+## PsKill
 PSKill allows us to kill processess either locally or on remote targets. An example is if i screw up with PSexec i can use PSKill to kill the process.
 
 `PsKill \\test u $username -p $password notepad`
 
 
-## PSloggedon
+## PsLoggedon
 Shows all users logged on the target locally and remotely.
 
-## PSLoglist
+## PsLoglist
 Shows the event log
 Theres a shit ton of options here...
 
