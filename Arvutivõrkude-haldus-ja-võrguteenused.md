@@ -66,6 +66,12 @@ also
 
 $cmd-> start, stop, restart, pause, find, config and more
 
+We can remotely set a service to either manual(demand), automatic or disabled also we can start and stop it.
+
+`psservice \\test -u $username -p $password setconfig RemoteRegistry demand`
+
+`psservice \\test -u $username -p $password start RemoteRegistry`
+
 ## PsShutdown
 
 psshutdown \\test
