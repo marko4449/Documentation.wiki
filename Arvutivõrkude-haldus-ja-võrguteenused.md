@@ -26,8 +26,11 @@ The ability to get a computers SID without searching the registry. Also works fo
 ## PsInfo
 PSinfo \\test
 Gives you the machines information from uptime to the type of video driver it uses. (fucker didnt work.. only locally Remote Registry service isnt enabled run -> services.msc)
+
 -d disk information
+
 -h hotfixes
+
 -s installed applications and their versions
 
 ## PsKill
