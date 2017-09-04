@@ -77,5 +77,10 @@ We can remotely set a service to either manual(demand), automatic or disabled al
 psshutdown \\test
 
 -d instead hibernate
+## PsSuspend
 
+Similar to PsKill but lets you suspend the process and later on resume it.
 
+pssuspend \\test $PID or $Name
+
+To resume the process just add -r next to $PID or $Name.
