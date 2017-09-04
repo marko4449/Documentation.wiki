@@ -9,6 +9,7 @@ Secondly if the psexec doesnt connect and gives the error ACCESS DENIED then fol
 * Set its value to 1
 * Reboot your remove server
 
+Lastly some of these utilities wont work without Remote Registry being enabled. Check PsService on how to enable it.
 ## PsExec
 
 Lets us access the target computer remotely.
