@@ -18,6 +18,10 @@ Lets us access the target computer remotely.
 
 $cmd - command prompt, notepad anything you want to execute. Also by adding -i you can display the executable on the targets screen.
 
+Sending messages using PsExec
+
+`psexec \\test -u test -p ooniks2 msg * nub`
+
 ## PsGetSid
 
 The ability to get a computers SID without searching the registry. Also works for local users.
