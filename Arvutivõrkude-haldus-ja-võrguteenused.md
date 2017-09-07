@@ -20,7 +20,11 @@ $cmd - command prompt, notepad anything you want to execute. Also by adding -i y
 
 Sending messages using PsExec
 
-`psexec \\test -u test -p ooniks2 msg * nub`
+`psexec -s \\test -u test -p $password msg * nub`
+
+-s admin rights
+
+psexec \\test -u test -p test -i "c:\Program Files\Internet Explorer\iexplore.exe" "https://9gag.com"
 
 ## PsGetSid
 
