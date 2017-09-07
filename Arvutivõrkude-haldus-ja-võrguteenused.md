@@ -10,8 +10,8 @@ Secondly if the psexec doesnt connect and gives the error ACCESS DENIED then fol
 * Reboot your remove server
 Also the fast way is to just copy this line into CMD
 
-reg add HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\system
-/v LocalAccountTokenFilterPolicy /t REG_DWORD /d 1 /f
+`reg add HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\system`
+`/v LocalAccountTokenFilterPolicy /t REG_DWORD /d 1 /f`
 
 Lastly some of these utilities wont work without Remote Registry being enabled. Check PsService on how to enable it.
 ## PsExec
