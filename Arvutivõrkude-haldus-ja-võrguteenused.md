@@ -28,7 +28,7 @@ Sending messages using PsExec
 
 -s admin rights
 
-psexec \\test -u test -p test -i "c:\Program Files\Internet Explorer\iexplore.exe" "https://9gag.com"
+`psexec \\test -u test -p test -i "c:\Program Files\Internet Explorer\iexplore.exe" "https://9gag.com"`
 
 ## PsGetSid
 
