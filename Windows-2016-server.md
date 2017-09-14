@@ -28,8 +28,10 @@
 >  IF shit wont work then you have to add Always wait for the network at computer startup and logon
 
 4. Computer configuration > policies > administrative templates > system/logon > always wait for the network at computer startup and logon
-> If you want to patch the MSI by yourself, you can follow these steps.
 
+With some programs there are too many languages in the msi file. So that means we have to remove them with Superorca or else Group policy thinks that the file is corrupted.
+
+> If you want to patch the MSI by yourself, you can follow these steps.
 >     Download the latest MSI from LibreOffice ( here )
 >     Download SuperOrca from THIS website.
 >     Install it by spamming next next next ok a few times.
