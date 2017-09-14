@@ -8,3 +8,23 @@
 4. Add users to the group policy
 5. cmd gpupdate /force
 
+## Sharing a drive with group
+
+1. Shrink a desired size partition.
+2. change the security settings and add $group
+3. Group policy -> user configuration -> Preferences > Windows Settings > Drive Maps > action=update, location=\\POST4SERVER\Jagatud baarikapp, show this drive, reconnect=enabled
+4.add authenticated users and $group
+
+## Change the wallpaper
+
+1. Group policy > Computer configuration > administrative templates > system/group policy add Configure user group policy loopback processing mode 
+2. User configuration > policies > Administrative templates > desktop  add Desktop Wallpaper > Wallpapername=\\POST4SERVER\share\pilt1.jpg
+
+## Installing files when the user logs in
+
+1. Group policy > policies > software settings > software installation > add msi executable
+2. The path cant be a local directory like this C:\Windows\System32 ( \\POST4SERVER\Tarkvara  < correct way to insert path )
+3. New package > deployment=assigned, install this application at logon=true
+>  IF shit wont work then you have to add Always wait for the network at computer startup and logon
+
+4. Computer configuration > policies > administrative templates > system/logon > always wait for the network at computer startup and logon
