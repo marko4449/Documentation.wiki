@@ -42,3 +42,29 @@ With some programs there are too many languages in the msi file. So that means w
 >     Now, click on Apply.
 >     Now click on File-> Save as, save it to whatever folder you want
 
+## Deploying printer
+
+Make sure you have a printer installed on one computer.
+1. Server manager > print management 
+
+    Open Print Management.
+
+    In the left pane, click Print Servers, click the applicable print server, and click Printers.
+
+    In the center pane, right-click the applicable printer, and then click Deploy with Group Policy.
+
+    In the Deploy with Group Policy dialog box, click Browse, and then choose or create a new GPO for storing the printer connections.
+
+    Click OK.
+
+    Specify whether to deploy the printer connections to users, or to computers:
+        To deploy to groups of computers so that all users of the computers can access the printers, select the The computers that this GPO applies to (per machine) check box.
+
+        To deploy to groups of users so that the users can access the printers from any computer they log onto, select the The users that this GPO applies to (per user) check box.
+
+    Click Add.
+
+    Repeat steps 3 through 6 to add the printer connection setting to another GPO, if necessary.
+
+    Click OK.
+
