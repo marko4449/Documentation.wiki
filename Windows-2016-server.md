@@ -28,3 +28,15 @@
 >  IF shit wont work then you have to add Always wait for the network at computer startup and logon
 
 4. Computer configuration > policies > administrative templates > system/logon > always wait for the network at computer startup and logon
+> If you want to patch the MSI by yourself, you can follow these steps.
+
+>     Download the latest MSI from LibreOffice ( here )
+>     Download SuperOrca from THIS website.
+>     Install it by spamming next next next ok a few times.
+>     Open SuperOrca
+>     File -> Open -> Select the LibreOffice MSI you downloaded previously.
+>     Click on Tools -> Summary Information…
+>     In the field called “Languages”, remove all the numbers in there EXCEPT 1033.
+>     Now, click on Apply.
+>     Now click on File-> Save as, save it to whatever folder you want
+
