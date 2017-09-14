@@ -25,7 +25,7 @@
 1. Group policy > policies > software settings > software installation > add msi executable
 2. The path cant be a local directory like this C:\Windows\System32 ( \\POST4SERVER\Tarkvara  < correct way to insert path )
 3. New package > deployment=assigned, install this application at logon=true
->  IF shit wont work then you have to add Always wait for the network at computer startup and logon
+>  IF it doesnt work then you have to add Always wait for the network at computer startup and logon
 
 4. Computer configuration > policies > administrative templates > system/logon > always wait for the network at computer startup and logon
 
