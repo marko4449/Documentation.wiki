@@ -58,9 +58,6 @@ Make sure you have a printer installed on one computer.
     Click OK.
 
     Specify whether to deploy the printer connections to users, or to computers:
-        To deploy to groups of computers so that all users of the computers can access the printers, select the The computers that this GPO applies to (per machine) check box.
-
-        To deploy to groups of users so that the users can access the printers from any computer they log onto, select the The users that this GPO applies to (per user) check box.
 
     Click Add.
 
