@@ -54,6 +54,8 @@ PSKill allows us to kill processess either locally or on remote targets. An exam
 
 ## PsLoggedon
 Shows all users logged on the target locally and remotely.
+ 
+> Needs to have remote registry enabled. Run -> services.msc
 
 ## PsLoglist
 Shows the event log
