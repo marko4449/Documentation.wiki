@@ -1,6 +1,8 @@
 # Installing DNS and active directory
 ## Preconfiguration and installation
-Firstly you have to change the servers ip to a static one. In this documentation i will be using 192.168.1.10 and dns will be 127.0.0.1. Also we wont be using a server DHCP(since my router is being a smartass and i cant disable it -_-) > Note to self change the servers computer name to something simple.
+Firstly you have to change the servers ip to a static one. In this documentation i will be using 192.168.1.10 and dns will be 127.0.0.1. Also we wont be using a server DHCP(since my router is being a smartass and i cant disable it -_-)
+
+> Note to self change the servers computer name to something simple.
 
 Firstly in the server manager choose add roles and features from there pick DNS server and Active directory domain services. 
 
