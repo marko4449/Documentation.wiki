@@ -1,3 +1,18 @@
+# Installing DNS and active directory
+## Preconfiguration 
+Firstly you have to change the servers ip to a static one. In this documentation i will be using 192.168.1.10 and dns will be 127.0.0.1. Also we wont be using a server DHCP(since my router is being a smartass and i cant disable it -_-) > Note to self change the servers computer name to something simple.
+
+Firstly in the server manager choose add roles and features from there pick DNS server and Active directory domain services. 
+
+## Active directory
+
+Before ending the installation window there should be an option to promote server to domain controller. Now choose to create a new forest and insert your desired domain name. Add a password, next we cant create a dns delegation so skip that. A default NetBIOS is set but you can change it if it is desired. The other options arent necessary for now so just skip em and press install.
+
+## DNS
+Now comes the DNS part
+
+
+
 # Group policy
 
 ## disabling cmd
