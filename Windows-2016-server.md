@@ -13,7 +13,7 @@ Before ending the installation window there should be an option to promote serve
 ## DNS
 Now comes the DNS part open it up from Tools and choose to create a new zone. It has to be a primary and the store zone in active directory must be ticked > to all dns servers running on domain controllers > ipv4 > add the servers subnet > allow only secure dynamic updates
 
-
+Also note to self you need to own a domain to connect one to it 
 
 # Group policy
 
