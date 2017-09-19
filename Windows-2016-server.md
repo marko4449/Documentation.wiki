@@ -45,7 +45,9 @@ Before ending the installation window there should be an option to promote serve
 
 4. Computer configuration > policies > administrative templates > system/logon > always wait for the network at computer startup and logon
 
-With some programs there are too many languages in the msi file. So that means we have to remove them with Superorca or else Group policy thinks that the file is corrupted.
+With some programs there are too many languages in the msi file. So that means we have to remove them with Superorca or else Group policy thinks that the file is corrupted. 
+
+Also the path should look like this //server/$file
 
 > If you want to patch the MSI by yourself, you can follow these steps.
 >     Download the latest MSI from LibreOffice ( here )
