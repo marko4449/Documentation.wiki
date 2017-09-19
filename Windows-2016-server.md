@@ -10,10 +10,9 @@ Firstly in the server manager choose add roles and features from there pick DNS 
 
 Before ending the installation window there should be an option to promote server to domain controller. Now choose to create a new forest and insert your desired domain name. Add a password, next we cant create a dns delegation so skip that. A default NetBIOS is set but you can change it if it is desired. The other options arent necessary for now so just skip em and press install. 
 
-## DNS
-Now comes the DNS part open it up from Tools and choose to create a new zone. It has to be a primary and the store zone in active directory must be ticked > to all dns servers running on domain controllers > ipv4 > add the servers subnet > allow only secure dynamic updates
+> ## DNS
+> Now comes the DNS part open it up from Tools and choose to create a new zone. It has to be a primary and the store zone in active directory must be ticked > to all dns servers running on domain controllers > ipv4 > add the servers subnet > allow only secure dynamic updates
 
-Also note to self you need to own a domain to connect one to it 
 
 # Group policy
 
