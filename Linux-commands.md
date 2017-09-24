@@ -1,17 +1,1 @@
-### Current working directory
-
-`pwd`
-
-### Last five lines of a files contents
-
-`tail -n 5 filename.txt`
-
-### Find string in a file
-
-`grep word filename.txt`
-
-### search for files containing string 
-
-`egrep -l 500 *`
-
-search files by extension
+![](https://thenewboston.com/images/forum/upload/2014-11-11/72240ebc471742136d001863ab8efeaf.png)
