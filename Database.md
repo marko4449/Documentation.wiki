@@ -1,4 +1,4 @@
-Create root account
+## Create root account
 
 grant all privileges on *.* to 'root'@'localhost' identified by '$password';
 
