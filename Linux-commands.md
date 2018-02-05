@@ -1,1 +1,0 @@
-![](https://thenewboston.com/images/forum/upload/2014-11-11/72240ebc471742136d001863ab8efeaf.png)
