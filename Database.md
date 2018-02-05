@@ -7,3 +7,5 @@ Create owncloud(example) account
 GRANT ALL ON owncloud.* to 'owncloud'@'localhost' IDENTIFIED BY '$password';
 
 flush privileges;
+
+
