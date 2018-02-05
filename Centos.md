@@ -1,10 +1,10 @@
 ## Changing an interface to automatically request a dynamic ip
 
-> vim /etc/sysconfig/network
+vim /etc/sysconfig/network
 
 > NETWORKING=yes
 
-> vim /etc/sysconfig/network-scripts/ifcfg-$device
+vim /etc/sysconfig/network-scripts/ifcfg-$device
 
 > DEVICE=$device
 
