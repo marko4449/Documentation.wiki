@@ -30,7 +30,7 @@ setsebool -P $boolvalue 1 ----> 0 for disable
 
 `firewall-cmd --add-service=https --permanent`
 
-##list firewall rules by definition
+## list firewall rules by definition
 
 `firewall-cmd --list-all`
 
