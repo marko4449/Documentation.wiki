@@ -14,9 +14,11 @@ vim /etc/sysconfig/network-scripts/ifcfg-$device
 
 ## SElinux add exceptions
 
-getsebool -a to show all
+`getsebool -a to show all`
 
-getsebool -a | grep cobbler show all cobbler related
+show all cobbler related
+
+`getsebool -a | grep cobbler `
 
 setsebool -P $boolvalue 1 ----> 0 for disable
 
