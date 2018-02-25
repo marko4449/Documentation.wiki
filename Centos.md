@@ -11,3 +11,15 @@ vim /etc/sysconfig/network-scripts/ifcfg-$device
 > BOOTPROTO=dhcp
 
 > ONBOOT=yes
+
+## SElinux add exceptions
+
+getsebool -a to show all
+
+getsebool -a | grep cobbler show all cobbler related
+
+setsebool -P $boolvalue 1 ----> 0 for disable
+
+-P ===> persistent across reboots 
+
+
