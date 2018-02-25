@@ -24,4 +24,16 @@ setsebool -P $boolvalue 1 ----> 0 for disable
 
 -P ===> persistent across reboots 
 
+## setting firewall rules with firewalld
 
+`firewall-cmd --add-port=80/tcp --permanent`
+
+`firewall-cmd --add-service=https --permanent`
+
+##list firewall rules by definition
+
+`firewall-cmd --list-all`
+
+`firewall-cmd --list-services`
+
+`firewall-cmd --list-ports`
