@@ -13,3 +13,11 @@ cobbler distro add --name=Centos7 --kernel=/mnt/iso/images/pxeboot/vmlinuz --ini
 adding an iso the simple way
 
 cobbler import --path=/mnt/ --name=CentOS_6.5
+
+## debian and ubuntu based
+
+Firstly you have to replace initrd and linux files from the original ones if theres a cd rom error.
+
+http://ftp.nl.debian.org/debian/dists/stretch/main/installer-amd64/current/images/netboot/
+
+download netboot.tar.gz
