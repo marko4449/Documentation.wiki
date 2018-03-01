@@ -21,3 +21,9 @@ Firstly you have to replace initrd and linux files from the original ones if the
 http://ftp.nl.debian.org/debian/dists/stretch/main/installer-amd64/current/images/netboot/
 
 download netboot.tar.gz
+
+### debian and ubuntu hostname force
+
+If theres a problem with the hostname setup then go to /var/lib/tftpd/$file
+
+and find the hostname line to change or otherwise go to webui system and set the hostname there.
