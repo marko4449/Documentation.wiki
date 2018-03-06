@@ -17,3 +17,7 @@ enable -> config t > interface gigabitethernet 0/0 > ip address $ip $netmask > n
 ## set password and encrypt it
 
 en > config t > enable password $password > service password-encryption
+
+## set console password
+
+en > conf t > console line 0 > password $password
