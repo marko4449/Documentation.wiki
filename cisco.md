@@ -1,3 +1,7 @@
+## show interface
+
+sh ip interface brief
+
 ## saving configuration
 
 en > copy running-config startup-config
