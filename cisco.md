@@ -41,3 +41,13 @@ R1(dhcp-config)#default-router 10.1.1.1
 R1(dhcp-config)#dns-server 10.1.1.1
 
 R1(config)#ip dhcp excluded-address 10.1.1.1 10.1.1.100
+
+## ip helper 
+
+S1(config)#interface vlan 10
+
+ip helper-address $ip
+
+## static route
+
+ip route $sourceip $netmask $destinationip
