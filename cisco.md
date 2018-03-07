@@ -21,3 +21,19 @@ en > config t > enable password $password > service password-encryption
 ## set console password
 
 en > conf t > console line 0 > password $password
+
+## typo clear
+
+Router(config)# no ip domain-lookup 
+
+## configure dhcp with excluded range
+
+R1(config)#ip dhcp pool $name
+
+R1(dhcp-config)#network 10.1.1.0 255.255.255.0
+
+R1(dhcp-config)#default-router 10.1.1.1
+
+R1(dhcp-config)#dns-server 10.1.1.1
+
+R1(config)#ip dhcp excluded-address 10.1.1.1 10.1.1.100
