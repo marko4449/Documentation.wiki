@@ -54,4 +54,4 @@ router
 
 ip route $sourceip $netmask $destinationip
 
-Since the router doesnt know about the switches vlans we will route them. For example vlan 10 is 10.1.10.0 and the switches ip is 10.1.1.1. So for the router we create this rule ip route 10.1.10.0 255.255.255.0 10.1.1.1. Same for the other vlans if the switch has more than one.
+Since the router doesnt know about the switches vlans we will route them. For example vlan 10 is 10.1.10.0 and the switches ip is 10.1.1.1. So for the router we create this rule _ip route 10.1.10.0 255.255.255.0 10.1.1.1_. Same for the other vlans if the switch has more than one.
