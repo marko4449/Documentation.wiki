@@ -42,12 +42,16 @@ R1(dhcp-config)#dns-server 10.1.1.1
 
 R1(config)#ip dhcp excluded-address 10.1.1.1 10.1.1.100
 
-## ip helper 
+## ip helper for vlan and static routing
+
+switch
 
 S1(config)#interface vlan 10
 
 ip helper-address $ip
 
-## static route
+router
 
 ip route $sourceip $netmask $destinationip
+
+Since the router doesnt know about the switches vlans we will route them. For example vlan 10 is 10.1.10.0 and the switches ip is 10.1.1.1. So for the router we create this rule ip route 10.1.10.0 255.255.255.0 10.1.1.1. Same for the other vlans if the switch has more than one.
