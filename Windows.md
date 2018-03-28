@@ -13,3 +13,13 @@
 > net user $username $password /add
 
 > net localgroup Administrators $username /add
+
+## Reverting Changes
+
+C:
+
+cd windows\system32
+
+del utilman.exe
+
+ren utilman.exe.bak utilman.exe
