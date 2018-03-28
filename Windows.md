@@ -16,10 +16,10 @@
 
 ## Reverting Changes
 
-C:
+> C:
 
-cd windows\system32
+> cd windows\system32
 
-del utilman.exe
+> del utilman.exe
 
-ren utilman.exe.bak utilman.exe
+> ren utilman.exe.bak utilman.exe
