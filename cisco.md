@@ -74,3 +74,9 @@ S1 -> vtp domain $name
 
 S1 -> interface range fastethernet f0/1-15 -> switchport mode trunk
 
+S2 -> vtp mode client
+
+S2 -> interface range fastethernet f0/15-20 -> switchport mode access -> switchport access vlan 10
+
+S2 -> interface range fastethernet f0/10-14 -> switchport mode access -> switchport access vlan 20
+
