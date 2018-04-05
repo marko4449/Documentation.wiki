@@ -55,3 +55,10 @@ router
 ip route $sourceip $netmask $destinationip
 
 Since the router doesnt know about the switches vlans we will route them. For example vlan 10 is 10.1.10.0 and the switches ip is 10.1.1.1. So for the router we create this rule `ip route 10.1.10.0 255.255.255.0 10.1.1.1`. Same for the other vlans if the switch has more than one.
+
+## OSPF setup
+
+this lesson requires 3 router which are connected to subnets 10.1.1.4/30 and 10.1.1.8/30. 
+R1 -> router ospf 1 -> network 10.1.1.4 0.0.0.3 area 0 
+R2 -> router ospf 1 -> network 10.1.1.4 0.0.0.3 area 0 and network 10.1.1.8 0.0.0.3 area 0
+R3 -> router ospf 1 -> network 10.1.1.8 0.0.0.3 area 0
