@@ -59,6 +59,9 @@ Since the router doesnt know about the switches vlans we will route them. For ex
 ## OSPF setup
 
 this lesson requires 3 router which are connected to subnets 10.1.1.4/30 and 10.1.1.8/30. 
+
 R1 -> router ospf 1 -> network 10.1.1.4 0.0.0.3 area 0 
+
 R2 -> router ospf 1 -> network 10.1.1.4 0.0.0.3 area 0 and network 10.1.1.8 0.0.0.3 area 0
+
 R3 -> router ospf 1 -> network 10.1.1.8 0.0.0.3 area 0
