@@ -65,3 +65,12 @@ R1 -> router ospf 1 -> network 10.1.1.4 0.0.0.3 area 0
 R2 -> router ospf 1 -> network 10.1.1.4 0.0.0.3 area 0 and network 10.1.1.8 0.0.0.3 area 0
 
 R3 -> router ospf 1 -> network 10.1.1.8 0.0.0.3 area 0
+
+## Switch create vlan
+
+S1 -> vlan 10 -> name $name -> vlan 20 -> name $name
+
+S1 -> vtp domain $name
+
+S1 -> interface range fastethernet f0/1-15 -> switchport mode trunk
+
