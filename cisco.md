@@ -2,6 +2,10 @@
 
 sh ip interface brief
 
+## set switch ip address
+
+S1 conf t -> ip name-server $ip
+
 ## saving configuration
 
 en > copy running-config startup-config
