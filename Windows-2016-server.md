@@ -83,3 +83,10 @@ Make sure you have a printer installed on one computer.
 
     Click OK.
 
+## Getting .wim files from esd
+
+open CMD and type dism /Get-WimInfo /WimFile:install.esd
+
+Get the index number and type in the next command.
+
+dism /export-image /SourceImageFile:install.esd /SourceIndex:8 /DestinationImageFile:install.wim /Compress:max /CheckIntegrity
