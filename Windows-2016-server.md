@@ -90,3 +90,7 @@ open CMD and type dism /Get-WimInfo /WimFile:install.esd
 Get the index number and type in the next command.
 
 dism /export-image /SourceImageFile:install.esd /SourceIndex:8 /DestinationImageFile:install.wim /Compress:max /CheckIntegrity
+
+##PXE
+66 hostname $server
+67 boot\x64\wdsmgfw.efi
